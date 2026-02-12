@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Surbhi Thakur
 
-<!--
-**thakursurbhi2004-crypto/thakursurbhi2004-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 💻 Software Engineer
+- 🌱 Currently learning: Python
+- 🔭 Working on: Linux and Robotics projects
+- 📫 Contact: thakursurbhi@gmail.com
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- JavaScript
+- HTML/CSS
+- Robotics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/surbhi-thakur404
+
