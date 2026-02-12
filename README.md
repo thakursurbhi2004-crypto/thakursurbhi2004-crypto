@@ -4,7 +4,7 @@
 - 💻 Software Engineer
 - 🌱 Currently learning: Python
 - 🔭 Working on: Linux and Robotics projects
-- 📫 Contact: thakursurbhi@gmail.com
+- 📫 Contact: thakursurbhi2004@gmail.com
 
 ## Skills
 - Python
